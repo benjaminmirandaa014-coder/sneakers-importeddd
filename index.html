@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sneakers Importeddd</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Demo de tienda online de zapatillas.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<style>
+:root{color-scheme:light;--ink:#0b0c10;--mut:#5b5f69;--line:#dcdde2;--mag:#9c1f8c;--red:#c5202c;--soft:#f3f3f5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+h1,h2,h3{font-stretch:125%;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,44px)}p{margin:0}img{display:block;max-width:100%;height:auto}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}a{color:inherit}
+:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,3vw,32px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border-radius:3px}
+.btn:hover{background:#a51822}.cinta{display:inline-block;background:var(--mag);color:#fff;font-weight:700;padding:3px 14px;clip-path:polygon(0 8%,100% 0,98% 94%,2% 100%)}
+.cinta.r{background:var(--red)}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff}
+header .w{display:flex;align-items:center;gap:22px;height:66px}
+header img{width:50px;height:50px;border-radius:50%}
+.mar{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;font-stretch:125%;font-size:16px;line-height:1.05;margin-right:auto}
+header nav{display:flex;gap:22px}header nav a{text-decoration:none;padding:10px 0}header nav a:hover{text-decoration:underline;text-underline-offset:5px}
+#abrir{display:flex;align-items:center;gap:9px;min-height:44px;padding:0 16px;background:#fff;color:var(--ink);font-weight:700;border-radius:3px}
+#cant{min-width:24px;height:24px;border-radius:12px;background:var(--red);color:#fff;font-size:14px;line-height:24px;text-align:center;padding:0 6px}
+@media(max-width:760px){header nav{display:none}}
+</style>
+<header><div class="w"><a class="mar" href="#inicio"><img src="img/logo.webp" alt="" width="50" height="50"><span>Sneakers<br>Importeddd</span></a>
+<nav><a href="#catalogo">Zapatillas</a><a href="#comprar">Cómo comprar</a><a href="#local">El local</a></nav>
+<button id="abrir" type="button">Carrito <span id="cant">0</span></button></div></header>
+<main>
+<style>
+#inicio{background:var(--ink);color:#fff}
+#inicio .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(24px,4vw,60px);align-items:center;padding-block:clamp(28px,4.4vw,60px)}
+h1{font-size:clamp(38px,5.3vw,68px);font-weight:900}
+#inicio p.s{margin:16px 0 22px;font-size:18px;max-width:34ch;color:#d4d6dd}
+#tallas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:470px}
+#tallas button{min-height:74px;border:2px solid #4a4e5a;border-radius:3px;text-align:left;padding:8px 13px;line-height:1.05;transition:background .15s,border-color .15s}
+#tallas b{display:block;font-size:29px;font-stretch:125%;font-weight:800}#tallas span{font-size:14px;color:#c0c3cc}
+#tallas button:hover{border-color:#fff}#tallas button[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}#tallas button[aria-pressed=true] span{color:var(--mut)}
+#ver{margin-top:20px}
+#muro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;position:relative}
+#muro button{padding:0;position:relative;overflow:hidden;border-radius:3px}#muro img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .35s}
+#muro button:hover img{transform:scale(1.04)}#muro .cinta{position:absolute;left:0;bottom:12px;font-size:14px}
+@media(max-width:760px){#inicio .w{grid-template-columns:minmax(0,1fr)}#tallas{max-width:none}#tallas button{min-height:64px;padding:7px 11px}#tallas b{font-size:25px}#ver{width:100%}#muro .cinta{font-size:13px;padding:2px 9px}}
+#pagos{background:var(--mag);color:#fff}#pagos .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:22px}
+#pagos b{display:block;font-size:clamp(20px,2.3vw,28px);font-stretch:125%;font-weight:800;line-height:1.1}
+@media(max-width:860px){#pagos .w{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}#pagos div div{font-size:15px;line-height:1.35}}
+</style>
+<section id="inicio"><div class="w"><div><h1>¿Qué talle calzás?</h1><p class="s">Tocá tu número y te mostramos solo los modelos disponibles en ese talle.</p>
+<div id="tallas" role="group" aria-label="Elegí tu talle europeo"></div><a class="btn" id="ver" href="#catalogo">Ver zapatillas</a></div>
+<div id="muro"></div></div></section>
+<section id="pagos" aria-label="Medios de pago y envíos"><div class="w"><div><b>35% menos</b><div>pagando en efectivo</div></div><div><b>3 cuotas</b><div>sin interés</div></div><div><b>Todo el país</b><div>hacemos envíos</div></div><div><b>Un regalito</b><div>comprando en el local</div></div></div></section>
+<style>
+#catalogo{padding-block:clamp(40px,6vw,72px)}
+.fil{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 14px}
+.fil button{min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:3px;font-weight:600}.fil button:hover{border-color:var(--ink)}
+.fil button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px}
+.bar input,.bar select,#car input{height:48px;border:1.5px solid #a9acb5;border-radius:3px;padding:0 12px;background:#fff;font-size:16px;width:100%}
+.est{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:16px 0;min-height:44px;color:var(--mut)}.est button{min-height:44px;color:var(--red);font-weight:700;text-decoration:underline;text-underline-offset:4px;padding:0}
+#grilla{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 16px}
+.p{text-align:left;padding:0;display:block;width:100%}.p .f{overflow:hidden;border-radius:3px;background:var(--soft)}
+.p img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .35s}.p:hover img{transform:scale(1.04)}
+.p h3{font-size:17px;margin:12px 0 2px;line-height:1.15}.p .c{color:var(--mut);font-size:15px;line-height:1.3}.p .pr{font-size:20px;font-weight:800;margin-top:7px;line-height:1.2}.p .ef{font-size:15px;color:var(--mag);font-weight:700}.p .t{font-size:14px;color:var(--mut)}
+#mas{display:flex;margin:36px auto 0;background:var(--ink)}
+@media(max-width:1000px){#grilla{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){#grilla{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 10px}.p h3{font-size:15px}.p .pr{font-size:18px}.p .ef,.p .c{font-size:14px}.bar{grid-template-columns:repeat(2,minmax(0,1fr))}.bar input{grid-column:1/3}.fil{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:3px 16px}.fil button{flex:none}}
+</style>
+<section id="catalogo"><div class="w"><h2>Zapatillas en stock</h2><div class="fil" id="fam" role="group" aria-label="Filtrar por modelo"></div>
+<div class="bar"><input id="busca" type="search" placeholder="Buscar modelo o color" aria-label="Buscar modelo o color"><select id="ftalle" aria-label="Talle"></select><select id="orden" aria-label="Ordenar"><option value="">Ordenar</option><option value="a">Menor precio</option><option value="z">Mayor precio</option></select></div>
+<div class="est"><span id="cuenta" aria-live="polite"></span><button id="limpiar" type="button" hidden>Quitar filtros</button></div>
+<div id="grilla"></div><button class="btn" id="mas" type="button">Ver más</button></div></section>
+<style>
+#comprar{background:var(--soft);padding-block:clamp(40px,6vw,72px)}#comprar ol{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+#comprar li{border-top:4px solid var(--ink);padding-top:16px}#comprar h3{font-size:21px;margin-bottom:8px}
+#local{background:var(--ink);color:#fff}#local .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(44px,6vw,80px)}
+#local h2{margin:14px 0}#local .dir{font-size:clamp(20px,2.4vw,27px);line-height:1.25;margin-bottom:22px}#local .cinta{font-size:18px}
+#local ul{list-style:none;padding:0;margin:14px 0 0}#local li{border-top:1px solid #3b3f4a}#local li a{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;padding:14px 0;text-decoration:none;font-weight:600}#local li a:hover{text-decoration:underline}#local li span{color:#c0c3cc;font-weight:400}
+footer{background:#000;color:#b9bcc5;font-size:14px}footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding-block:20px}
+@media(max-width:760px){#comprar ol,#local .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="comprar"><div class="w"><h2>Cómo comprar</h2><ol><li><h3>Elegís tu par</h3><p>Filtrás por talle y sumás al carrito los modelos que te gustan.</p></li><li><h3>Mandás el pedido</h3><p>Sale armado por WhatsApp. Ahí te pasamos fotos más detalladas y confirmamos el stock.</p></li><li><h3>Pagás y lo recibís</h3><p>Aceptamos todos los medios de pago. Lo retirás en Avellaneda o te lo enviamos.</p></li></ol></div></section>
+<section id="local"><div class="w"><div><span class="cinta">Encontranos en</span><h2>Vení a probártelas</h2><p class="dir">Centenario Uruguayo 2091, Avellaneda</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Centenario+Uruguayo+2091+Avellaneda" target="_blank" rel="noopener">Cómo llegar</a></div>
+<div><span class="cinta r">Seguinos</span><ul><li><a id="wsp" href="#">WhatsApp <span>11 5850-1959</span></a></li><li><a href="https://www.instagram.com/sneakersimporteddd2" target="_blank" rel="noopener">Instagram <span>@sneakersimporteddd2</span></a></li><li><a href="https://www.instagram.com/sneakersimporteddd1" target="_blank" rel="noopener">Cuenta de respaldo <span>@sneakersimporteddd1</span></a></li></ul></div></div></section>
+</main>
+<footer><div class="w"><span>Sneakers Importeddd, Avellaneda</span><span>Demo. Precios y talles sujetos a confirmación por WhatsApp. Sitio de Agencia Calamari.</span></div></footer>
+<style>
+dialog{border:0;padding:0;color:var(--ink);background:#fff}dialog::backdrop{background:#000a}
+.x{position:absolute;right:10px;top:10px;width:44px;height:44px;border-radius:50%;background:#fff;font-size:26px;line-height:1;z-index:2}.x:hover{background:var(--soft)}
+#ficha{width:min(940px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border-radius:4px;overflow:auto}
+#ficha .g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}#ficha .g>img{width:100%;height:100%;min-height:100%;object-fit:cover;aspect-ratio:1}
+#ficha .d{padding:34px 28px 26px}#ficha h2{font-size:28px;padding-right:36px}#ficha .c{color:var(--mut);margin:6px 0 16px}
+.pre{display:grid;gap:3px;border-block:1px solid var(--line);padding:14px 0;margin-bottom:18px}.pre b{font-size:28px;font-weight:800;line-height:1.1}.pre .ef{color:var(--mag);font-weight:700}
+.ts{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0 6px}.ts button{width:52px;height:48px;border:1.5px solid #a9acb5;border-radius:3px;font-weight:700}.ts button:hover{border-color:var(--ink)}.ts button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+#aviso{color:var(--red);font-weight:600;min-height:24px;font-size:15px}#ficha .btn{width:100%;margin-top:6px}
+@media(max-width:700px){#ficha .g{grid-template-columns:minmax(0,1fr)}#ficha .d{padding:20px 18px}}
+#car{margin:0 0 0 auto;height:100dvh;max-height:none;width:min(440px,100vw);max-width:none}
+#car[open]{display:flex;flex-direction:column}#car h2{font-size:24px;padding:20px}
+#items{flex:1;overflow:auto;padding:0 20px}.it{display:grid;grid-template-columns:78px minmax(0,1fr) auto;gap:12px;padding:14px 0;border-top:1px solid var(--line)}.it img{border-radius:3px}
+.it b{display:block;line-height:1.2}.it small{font-size:14px;color:var(--mut)}.it .q{display:flex;align-items:center;gap:4px}.it .q button{width:44px;height:44px;font-size:20px;border-radius:3px}.it .q button:hover{background:var(--soft)}.it .m{font-weight:700;white-space:nowrap}
+#pie{border-top:1px solid var(--line);padding:16px 20px 20px;display:grid;gap:10px}#pie fieldset{border:0;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}#pie legend{font-weight:700;font-size:15px;padding:0 0 5px}
+#pie label.o{display:flex;align-items:center;gap:8px;min-height:44px;border:1.5px solid var(--line);border-radius:3px;padding:4px 10px;font-size:15px;line-height:1.2;cursor:pointer}#pie label.o:has(:checked){border-color:var(--ink);background:var(--soft)}#pie input[type=radio]{width:18px;height:18px;flex:none;accent-color:var(--red)}
+.tot{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.tot b{font-size:27px;font-weight:800}#nota{font-size:14px;color:var(--mut)}#pie .btn{background:#147a3d}#pie .btn:hover{background:#0f6331}
+</style>
+<dialog id="ficha" aria-labelledby="fn"><button class="x" type="button" aria-label="Cerrar">×</button><div class="g"></div></dialog>
+<dialog id="car" aria-labelledby="ct"><button class="x" type="button" aria-label="Cerrar carrito">×</button><h2 id="ct">Tu carrito</h2><div id="items"></div>
+<div id="pie"><fieldset><legend>¿Cómo pagás?</legend><label class="o"><input type="radio" name="pago" id="pe" value="efectivo" checked>Efectivo, 35% menos</label><label class="o"><input type="radio" name="pago" id="pc" value="cuotas">3 cuotas sin interés</label></fieldset>
+<fieldset><legend>¿Cómo lo recibís?</legend><label class="o"><input type="radio" name="ent" id="er" value="retiro" checked>Retiro en el local</label><label class="o"><input type="radio" name="ent" id="ee" value="envio">Envío a domicilio</label></fieldset>
+<input id="loc" placeholder="Tu localidad y provincia" aria-label="Localidad y provincia" autocomplete="off" hidden>
+<div class="tot"><span>Total</span><b id="total"></b></div><p id="nota"></p><a class="btn" id="enviar" target="_blank" rel="noopener" href="#">Enviar pedido por WhatsApp</a></div></dialog>
+<script src="productos.js"></script>
+<script>{
+// ── Configuración ──
+const CONFIG={whatsapp:'5491158501959',descuento:.35,cuotas:3,porTanda:24};
+const FAM=[['','Todas'],['j1','Jordan 1'],['r3','Retro 3'],['r4','Retro 4'],['r11','Retro 11'],['r13','Retro 13'],['airmax','Air Max y Shox'],['af1','Air Force 1'],['adidas','Adidas'],['dunk','Dunk'],['vapor','VaporMax']];
+const $=s=>document.querySelector(s),plata=n=>'$'+Math.round(n).toLocaleString('es-AR'),foto=i=>`img/${String(i).padStart(2,'0')}.webp`;
+const efe=n=>n*(1-CONFIG.descuento),porId=i=>PRODUCTOS.find(p=>p.id===+i),norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const rango=t=>t.length===1?'Talle '+t[0]:t.length>2?`Talles ${t[0]} al ${t.at(-1)}`:'Talles '+t.join(' y ');
+const TALLES=[36,37,38,39,40,41,42,43,44],pares=n=>n+(n===1?' modelo':' modelos'),wa=t=>`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
+let est={f:'',t:0,q:'',o:'',n:CONFIG.porTanda},carro=[];
+try{carro=JSON.parse(localStorage.getItem('si-carro')||'[]').filter(x=>porId(x.id))}catch{}
+$('#wsp').href=wa('Hola! Vengo de la web, quería hacer una consulta.');
+
+function lista(){const q=norm(est.q.trim()).split(/\s+/);let l=PRODUCTOS.filter(p=>(!est.f||p.f===est.f)&&(!est.t||p.t.includes(est.t))&&q.every(w=>norm(p.n+' '+p.c).includes(w)));
+ if(est.o)l=[...l].sort((a,b)=>est.o==='a'?a.p-b.p:b.p-a.p);return l}
+function pintar(){const l=lista();
+ $('#tallas').innerHTML=TALLES.map(t=>`<button type="button" data-t="${t}" aria-pressed="${est.t===t}"><b>${t}</b><span>${pares(PRODUCTOS.filter(p=>p.t.includes(t)).length)}</span></button>`).join('');
+ $('#fam').innerHTML=FAM.map(([k,n])=>`<button type="button" data-f="${k}" aria-pressed="${est.f===k}">${n}</button>`).join('');
+ $('#ftalle').value=est.t||'';
+ $('#cuenta').textContent=l.length?pares(l.length)+(est.t?` en talle ${est.t}`:''):'No hay modelos con esos filtros. Probá con otro talle o modelo.';
+ $('#limpiar').hidden=!(est.f||est.t||est.q);
+ $('#grilla').innerHTML=l.slice(0,est.n).map(p=>`<button class="p" type="button" data-id="${p.id}"><div class="f"><img src="${foto(p.id)}" alt="${p.n} ${p.c}" loading="lazy" width="518" height="518"></div><h3>${p.n}</h3><div class="c">${p.c}</div><div class="pr">${plata(p.p)}</div><div class="ef">${plata(efe(p.p))} en efectivo</div><div class="t">${rango(p.t)}</div></button>`).join('');
+ $('#mas').hidden=l.length<=est.n;
+ const base=est.t?PRODUCTOS.filter(p=>p.t.includes(est.t)):PRODUCTOS,pref=[53,57,8,65,46,82,74,3,60,41,22,5,69],m=[...pref.map(porId).filter(p=>base.includes(p)),...base].filter((p,i,a)=>a.indexOf(p)===i).slice(0,4);
+ $('#muro').innerHTML=m.map(p=>`<button type="button" data-id="${p.id}" aria-label="Ver ${p.n} ${p.c}"><img src="${foto(p.id)}" alt=""><span class="cinta">${p.n}</span></button>`).join('');
+ $('#ver').textContent=est.t?`Ver los ${pares(base.length)} en ${est.t}`:`Ver los ${PRODUCTOS.length} modelos`}
+const set=o=>{est={...est,n:CONFIG.porTanda,...o};pintar()};
+$('#ftalle').innerHTML='<option value="">Todos los talles</option>'+TALLES.map(t=>`<option value="${t}">Talle ${t}</option>`).join('');
+$('#tallas').onclick=e=>{const b=e.target.closest('button');if(!b)return;const t=+b.dataset.t;set({t:est.t===t?0:t,f:'',q:''});$('#busca').value='';$(`#tallas [data-t="${t}"]`).focus({preventScroll:true})};
+$('#fam').onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=$('#fam').scrollLeft;set({f:b.dataset.f});$('#fam').scrollLeft=x;$(`#fam [data-f="${b.dataset.f}"]`).focus({preventScroll:true})};
+$('#ftalle').onchange=e=>set({t:+e.target.value});$('#orden').onchange=e=>set({o:e.target.value});$('#busca').oninput=e=>set({q:e.target.value});
+$('#limpiar').onclick=()=>{$('#busca').value='';set({f:'',t:0,q:''})};$('#mas').onclick=()=>{est.n+=CONFIG.porTanda;pintar()};
+for(const s of['#grilla','#muro'])$(s).onclick=e=>{const b=e.target.closest('[data-id]');if(b)abrir(porId(b.dataset.id))};
+
+let act,tal;
+function abrir(p){act=p;tal=p.t.includes(est.t)?est.t:p.t.length===1?p.t[0]:0;
+ $('#ficha .g').innerHTML=`<img src="${foto(p.id)}" alt="${p.n} ${p.c}"><div class="d"><h2 id="fn">${p.n}</h2><p class="c">${p.c}</p><div class="pre"><b>${plata(p.p)}</b><span>${CONFIG.cuotas} cuotas sin interés de ${plata(p.p/CONFIG.cuotas)}</span><span class="ef">${plata(efe(p.p))} pagando en efectivo</span></div><strong>Elegí tu talle (EUR)</strong><div class="ts">${p.t.map(t=>`<button type="button" data-t="${t}" aria-pressed="${t===tal}">${t}</button>`).join('')}</div><div id="aviso" role="alert"></div><button class="btn" id="sumar" type="button">Agregar al carrito</button></div>`;
+ $('#ficha').showModal()}
+$('#ficha .g').onclick=e=>{const b=e.target.closest('.ts button');if(b){tal=+b.dataset.t;$('#ficha .ts').querySelectorAll('button').forEach(x=>x.ariaPressed=x===b);$('#aviso').textContent=''}
+ if(e.target.id==='sumar'){if(!tal){$('#aviso').textContent='Elegí un talle para agregarlo.';return}const i=carro.find(x=>x.id===act.id&&x.t===tal);i?i.q++:carro.push({id:act.id,t:tal,q:1});$('#ficha').close();verCarro();$('#car').showModal()}};
+function verCarro(){try{localStorage.setItem('si-carro',JSON.stringify(carro))}catch{}
+ const n=carro.reduce((s,x)=>s+x.q,0),bruto=carro.reduce((s,x)=>s+x.q*porId(x.id).p,0),ef=$('#pe').checked,env=$('#ee').checked,tot=ef?efe(bruto):bruto;
+ $('#cant').textContent=n;$('#pie').hidden=!n;$('#loc').hidden=!env;
+ $('#items').innerHTML=n?carro.map((x,i)=>{const p=porId(x.id);return`<div class="it"><img src="${foto(p.id)}" alt="" width="78" height="78"><div><b>${p.n}</b><small>${p.c}, talle ${x.t}</small><div class="q"><button type="button" data-i="${i}" data-d="-1" aria-label="Quitar uno">−</button><span>${x.q}</span><button type="button" data-i="${i}" data-d="1" aria-label="Sumar uno">+</button></div></div><span class="m">${plata(p.p*x.q)}</span></div>`}).join(''):'<p>Todavía no agregaste ningún par.</p>';
+ $('#total').textContent=plata(tot);$('#nota').textContent=(ef?`Ahorrás ${plata(bruto-tot)}.`:`${CONFIG.cuotas} cuotas de ${plata(tot/CONFIG.cuotas)}.`)+(env?' El costo de envío se coordina por WhatsApp.':'');
+ const l=$('#loc').value.trim();
+ $('#enviar').href=wa(['Hola! Quiero hacer este pedido:','',...carro.map(x=>{const p=porId(x.id);return`• ${x.q} x ${p.n} (${p.c}), talle ${x.t}: ${plata(p.p*x.q)}`}),'',`Pago: ${ef?'efectivo (35% de descuento)':'3 cuotas sin interés'}`,`Entrega: ${env?'envío'+(l?' a '+l:''):'retiro en el local'}`,`Total: ${plata(tot)}${env?' + envío':''}`].join('\n'))}
+$('#items').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const x=carro[b.dataset.i];x.q+=+b.dataset.d;if(x.q<1)carro.splice(b.dataset.i,1);verCarro()};
+$('#pie').addEventListener('change',verCarro);$('#loc').oninput=verCarro;
+$('#abrir').onclick=()=>{verCarro();$('#car').showModal()};
+for(const d of document.querySelectorAll('dialog')){d.querySelector('.x').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}})}
+pintar();verCarro();
+}</script>
+</body></html>
